@@ -107,9 +107,4 @@ java -cp out/ Test
 - **Modular design** — separate methods for each feature (search, sort, booking, billing)
 - **Exception handling** — try-catch for date parsing, while-loop for email validation
 - **Java Collections Framework** — LinkedHashMap for ordered package storage and retrieval
-
 ---
-
-## Author
-
-Nidhi Borkar — Computer Engineering, Cummins College of Engineering for Women, Pune
